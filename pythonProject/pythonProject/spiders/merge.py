@@ -9,7 +9,7 @@ SPIDERS = ['tenpearls_spider', 'arhamsoft_spider', 'confiz_spider', 'conradlabs_
 
 # Temporary folder to store individual spider outputs
 TEMP_FOLDER = "temp_outputs"
-COMBINED_OUTPUT_FILE = "combined_output.csv"
+COMBINED_OUTPUT_FILE = "CsvFiles/combined_output.csv"
 
 
 def run_spiders():
